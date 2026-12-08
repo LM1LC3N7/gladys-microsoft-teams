@@ -110,3 +110,5 @@ themselves go through Microsoft's servers (Power Automate, Teams).
 - **Can Gladys read Teams messages?** No, this integration only sends.
 - **Several channels?** One channel webhook per Gladys for the scene action; each user can point their
   own webhook at any chat or channel.
+
+Microsoft Teams and its logo are trademarks of Microsoft Corporation.

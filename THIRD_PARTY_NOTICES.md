@@ -20,3 +20,5 @@ This integration contains no code taken from another project.
 
 - `test/kit/` is a copy of parts of `gladys-testkit` (Apache-2.0, same author as this repository): fake
   HTTPS servers, test clocks. Used by the tests only, not in the image.
+
+Microsoft Teams and its logo are trademarks of Microsoft Corporation.

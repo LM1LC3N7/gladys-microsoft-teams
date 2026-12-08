@@ -57,3 +57,5 @@ Release.
 
 Apache-2.0 (`LICENSE`). No third-party code; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) (also
 shipped in the Docker image).
+
+Microsoft Teams and its logo are trademarks of Microsoft Corporation.

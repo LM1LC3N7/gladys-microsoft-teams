@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Docs: trademark notice for Microsoft Teams (no logo: the Microsoft trademark rules could not be read)
+
 ## [0.1.2] - 2026-12-03
 
 ### Security

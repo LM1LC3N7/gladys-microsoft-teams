@@ -59,3 +59,4 @@
 
 - Azure Bot (receiving, replies) if users ask for it.
 - `keywords` for the store: teams, microsoft, workflows, power automate, webhook, notification.
+- 2026-12-08 — Logo: none; the Microsoft trademark pages (https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks and /usage/general) answer 403, so no permission can be shown; company name read on https://learn.microsoft.com/en-us/legal/termsofuse (Microsoft Corporation), trademark ownership not stated there: TO REVIEW. Notice added.

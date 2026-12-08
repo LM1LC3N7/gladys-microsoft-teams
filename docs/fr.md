@@ -116,3 +116,5 @@ d'avant le redémarrage ne sont pas connus (les webhooks Teams sont gratuits ; l
 - **Gladys peut-elle lire les messages Teams ?** Non, cette intégration ne fait qu'envoyer.
 - **Plusieurs canaux ?** Un webhook de canal par Gladys pour l'action de scène ; chaque utilisateur peut
   diriger son propre webhook vers n'importe quelle conversation ou canal.
+
+Microsoft Teams et son logo sont des marques de Microsoft Corporation.
