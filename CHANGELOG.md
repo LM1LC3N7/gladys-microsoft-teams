@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-08
+
 ### Changed
 
 - Docs: trademark notice for Microsoft Teams (no logo: the Microsoft trademark rules could not be read)
@@ -51,6 +53,7 @@ the notes of the version's GitHub Release.
   of messages not posted.
 - `LICENSE` and `THIRD_PARTY_NOTICES.md` shipped in the image.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-microsoft-teams/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-microsoft-teams/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-microsoft-teams/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-microsoft-teams/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-microsoft-teams/releases/tag/v0.1.1
